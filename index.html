@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubh Vivah — Kartik &amp; Priyanshi</title>
+  <meta name="description" content="Wedding invitation for Kartik and Priyanshi. Tap to open the sacred doorway.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f8e5bd' stroke='%23c89643' stroke-width='2'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-size='16' fill='%236e1e23'%3E%E0%A5%90%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@500;600&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="stage-viewport">
+    <!-- Ambient side lanterns (visible on wider viewports) -->
+    <div class="ambient-lanterns" aria-hidden="true">
+      <div class="lantern lantern--left-outer">
+        <span class="lantern-cord"></span>
+        <span class="lantern-body"></span>
+      </div>
+      <div class="lantern lantern--left-inner">
+        <span class="lantern-cord"></span>
+        <span class="lantern-body"></span>
+      </div>
+      <div class="lantern lantern--right-inner">
+        <span class="lantern-cord"></span>
+        <span class="lantern-body"></span>
+      </div>
+      <div class="lantern lantern--right-outer">
+        <span class="lantern-cord"></span>
+        <span class="lantern-body"></span>
+      </div>
+    </div>
+
+    <!-- Floating rose petals layer -->
+    <div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
+
+    <!-- Polite status announcement for assistive technologies -->
+    <p class="visually-hidden" id="doorStatus" aria-live="polite"></p>
+
+    <!-- Floating Replay control shown after opening -->
+    <button
+      type="button"
+      id="replayBtn"
+      class="replay-btn"
+      hidden
+      aria-label="Close door and replay opening animation"
+    >
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+        <path d="M3 3v5h5" />
+      </svg>
+      <span>Replay</span>
+    </button>
+
+    <!-- Background wedding song & floating bottom-right equalizer control -->
+    <audio id="bgMusic" preload="metadata" loop>
+      <source src="Pehli%20Dafa%20-%20Atif%20Aslam%20320Kbps.mp3" type="audio/mpeg">
+    </audio>
+    <button
+      type="button"
+      id="musicToggleBtn"
+      class="music-fab"
+      aria-label="Play background music: Pehli Dafa"
+    >
+      <span class="music-fab-ring" aria-hidden="true">
+        <span class="eq-bars">
+          <span class="eq-bar eq-bar--1"></span>
+          <span class="eq-bar eq-bar--2"></span>
+          <span class="eq-bar eq-bar--3"></span>
+        </span>
+      </span>
+    </button>
+
+    <!-- Main invitation doorway stage -->
+    <div class="arch-stage" id="archStage">
+      <!-- Left stone-ivory pillar -->
+      <div class="pillar pillar--left" aria-hidden="true"></div>
+
+      <!-- Inner archway frame & scalloped Rajasthani crown -->
+      <div class="doorway-frame">
+        <svg
+          class="arch-crown"
+          viewBox="0 0 400 110"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="archStone" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#f6e6cf" />
+              <stop offset="100%" stop-color="#ebd2b0" />
+            </linearGradient>
+            <linearGradient id="archGold" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#b98a41" />
+              <stop offset="50%" stop-color="#e7c67e" />
+              <stop offset="100%" stop-color="#a87932" />
+            </linearGradient>
+          </defs>
+          <!-- Solid spandrel corners framing the scalloped arch -->
+          <path
+            d="M0,0 H400 V110 C385,78 355,62 325,68 C302,44 268,38 242,48 C222,22 208,16 200,10 C192,16 178,22 158,48 C132,38 98,44 75,68 C45,62 15,78 0,110 Z"
+            fill="url(#archStone)"
+          />
+          <!-- Scalloped antique gold inner trim -->
+          <path
+            d="M0,110 C15,78 45,62 75,68 C98,44 132,38 158,48 C178,22 192,16 200,10 C208,16 222,22 242,48 C268,38 302,44 325,68 C355,62 385,78 400,110"
+            fill="none"
+            stroke="url(#archGold)"
+            stroke-width="5"
+          />
+          <path
+            d="M0,103 C16,72 46,56 75,62 C98,38 132,32 158,42 C178,16 192,10 200,4 C208,10 222,16 242,42 C268,32 302,38 325,62 C354,56 384,72 400,103"
+            fill="none"
+            stroke="#c79b52"
+            stroke-width="1.5"
+            opacity="0.7"
+          />
+        </svg>
+
+        <!-- Hanging brass temple bells -->
+        <div class="temple-bell temple-bell--left" aria-hidden="true">
+          <svg viewBox="0 0 48 110" width="48" height="110">
+            <defs>
+              <linearGradient id="bellBrassL" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#76511c" />
+                <stop offset="35%" stop-color="#e7c677" />
+                <stop offset="70%" stop-color="#b48334" />
+                <stop offset="100%" stop-color="#5d3d12" />
+              </linearGradient>
+            </defs>
+            <line x1="24" y1="0" x2="24" y2="54" stroke="#8f6729" stroke-width="2.5" stroke-dasharray="3 2" />
+            <circle cx="24" cy="56" r="4.5" fill="url(#bellBrassL)" />
+            <path d="M16,64 C16,58 32,58 32,64 L36,84 C38,89 43,92 43,95 L5,95 C5,92 10,89 12,84 Z" fill="url(#bellBrassL)" />
+            <ellipse cx="24" cy="95" rx="19" ry="3.2" fill="#634214" />
+            <circle cx="24" cy="98" r="3.5" fill="#d9b463" />
+          </svg>
+        </div>
+        <div class="temple-bell temple-bell--right" aria-hidden="true">
+          <svg viewBox="0 0 48 110" width="48" height="110">
+            <defs>
+              <linearGradient id="bellBrassR" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#76511c" />
+                <stop offset="35%" stop-color="#e7c677" />
+                <stop offset="70%" stop-color="#b48334" />
+                <stop offset="100%" stop-color="#5d3d12" />
+              </linearGradient>
+            </defs>
+            <line x1="24" y1="0" x2="24" y2="54" stroke="#8f6729" stroke-width="2.5" stroke-dasharray="3 2" />
+            <circle cx="24" cy="56" r="4.5" fill="url(#bellBrassR)" />
+            <path d="M16,64 C16,58 32,58 32,64 L36,84 C38,89 43,92 43,95 L5,95 C5,92 10,89 12,84 Z" fill="url(#bellBrassR)" />
+            <ellipse cx="24" cy="95" rx="19" ry="3.2" fill="#634214" />
+            <circle cx="24" cy="98" r="3.5" fill="#d9b463" />
+          </svg>
+        </div>
+
+        <!-- Inner Sanctuary (revealed as doors swing open) -->
+        <div class="sanctuary" id="invitationContent" inert>
+          <div class="sanctuary-ganesha">
+            <img
+              src="assets/ganesha-arch.jpg"
+              alt="Golden Lord Ganesha seated on a lotus beneath an ornate arch"
+              width="1024"
+              height="1024"
+              fetchpriority="high"
+            >
+          </div>
+
+          <div class="invite-lines" id="inviteLines">
+            <p class="invite-line invite-mantra" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+            <p class="invite-line invite-eyebrow">YOU ARE CORDIALLY INVITED</p>
+            <p class="invite-line invite-eyebrow invite-eyebrow--sub">TO THE WEDDING OF</p>
+
+            <h1 class="invite-couple" id="coupleHeading" tabindex="-1">
+              <span class="invite-line invite-name">Kartik</span>
+              <span class="invite-line invite-amp">&amp;</span>
+              <span class="invite-line invite-name">Priyanshi</span>
+            </h1>
+          </div>
+
+          <!-- Sacred Kalash, lit brass diyas, and Scroll cue -->
+          <div class="sanctuary-footer invite-line" id="sanctuaryFooter">
+            <div class="sacred-base">
+              <svg class="diya-kalash-art" viewBox="0 0 340 112" width="340" height="112" aria-hidden="true">
+                <defs>
+                  <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98" />
+                    <stop offset="35%" stop-color="#ffe27a" stop-opacity="0.72" />
+                    <stop offset="70%" stop-color="#ffb13b" stop-opacity="0.28" />
+                    <stop offset="100%" stop-color="#ff9d2e" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="brassDiya" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#8b6223" />
+                    <stop offset="45%" stop-color="#f6dd95" />
+                    <stop offset="100%" stop-color="#764e18" />
+                  </linearGradient>
+                  <linearGradient id="kalashPot" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#9e6d29" />
+                    <stop offset="38%" stop-color="#f7de96" />
+                    <stop offset="72%" stop-color="#ca943f" />
+                    <stop offset="100%" stop-color="#7b5118" />
+                  </linearGradient>
+                  <linearGradient id="coconutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#c38b59" />
+                    <stop offset="55%" stop-color="#966136" />
+                    <stop offset="100%" stop-color="#693e1d" />
+                  </linearGradient>
+                  <linearGradient id="baseMist" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#fcf4e8" stop-opacity="0" />
+                    <stop offset="100%" stop-color="#fcf4e8" stop-opacity="0.92" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Left Standing Brass Diya -->
+                <circle cx="56" cy="52" r="32" fill="url(#flameGlow)" />
+                <path d="M56,30 C61,40 62,48 56,54 C50,48 51,40 56,30 Z" fill="#fffbe0" />
+                <path d="M56,36 C58.5,43 59,48 56,52 C53,48 53.5,43 56,36 Z" fill="#ff9f1c" />
+                <path d="M32,62 Q56,69 80,62 L72,73 Q56,77 40,73 Z" fill="url(#brassDiya)" />
+                <rect x="52" y="74" width="8" height="14" rx="2" fill="url(#brassDiya)" />
+                <ellipse cx="56" cy="90" rx="18" ry="4" fill="url(#brassDiya)" />
+
+                <!-- Center Sacred Kalash with Fanning Mango Leaves -->
+                <g opacity="0.88">
+                  <path d="M170,40 C145,22 118,32 108,48 C126,45 144,44 162,50 Z" fill="#779a5a" />
+                  <path d="M170,40 C195,22 222,32 232,48 C214,45 196,44 178,50 Z" fill="#86a968" />
+                  <path d="M170,40 C148,36 128,50 120,66 C138,60 152,56 164,54 Z" fill="#638748" />
+                  <path d="M170,40 C192,36 212,50 220,66 C202,60 188,56 176,54 Z" fill="#6f9353" />
+                  <path d="M170,36 C158,14 148,26 154,48 L186,48 C192,26 182,14 170,36 Z" fill="url(#coconutGrad)" />
+                  <ellipse cx="170" cy="50" rx="22" ry="5" fill="#e6be6a" />
+                  <path d="M150,52 C136,68 138,94 170,98 C202,94 204,68 190,52 Z" fill="url(#kalashPot)" />
+                  <!-- Sacred crimson mauli band -->
+                  <path d="M148,64 Q170,70 192,64" fill="none" stroke="#b6373f" stroke-width="3" opacity="0.75" />
+                  <ellipse cx="170" cy="98" rx="18" ry="4" fill="#8a5e22" />
+                </g>
+
+                <!-- Right Standing Brass Diya -->
+                <circle cx="284" cy="52" r="32" fill="url(#flameGlow)" />
+                <path d="M284,30 C289,40 290,48 284,54 C278,48 279,40 284,30 Z" fill="#fffbe0" />
+                <path d="M284,36 C286.5,43 287,48 284,52 C281,48 281.5,43 284,36 Z" fill="#ff9f1c" />
+                <path d="M260,62 Q284,69 308,62 L300,73 Q284,77 268,73 Z" fill="url(#brassDiya)" />
+                <rect x="280" y="74" width="8" height="14" rx="2" fill="url(#brassDiya)" />
+                <ellipse cx="284" cy="90" rx="18" ry="4" fill="url(#brassDiya)" />
+
+                <!-- Soft sunlit mist at the base -->
+                <rect x="0" y="74" width="340" height="38" fill="url(#baseMist)" />
+              </svg>
+
+              <a href="#invitation-card" class="scroll-cue" id="scrollCue">
+                <span>SCROLL</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Double Doors -->
+        <div class="doors-wrapper" id="doorsWrapper">
+          <!-- Left Door Leaf -->
+          <div class="door-leaf door-leaf--left">
+            <img
+              src="assets/palace-doors.jpg"
+              alt=""
+              class="door-art door-art--left"
+              width="1024"
+              height="1536"
+              fetchpriority="high"
+            >
+            <div class="door-plaque" lang="hi">
+              <span class="door-plaque-text">शुभ</span>
+            </div>
+            <svg class="door-knocker" viewBox="0 0 64 76" width="54" height="64" aria-hidden="true">
+              <defs>
+                <linearGradient id="knockerGoldL" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f7dc94" />
+                  <stop offset="48%" stop-color="#c38f38" />
+                  <stop offset="100%" stop-color="#6b4715" />
+                </linearGradient>
+              </defs>
+              <circle cx="32" cy="22" r="15" fill="url(#knockerGoldL)" stroke="#754f19" stroke-width="1.5" />
+              <circle cx="32" cy="22" r="9" fill="#9a6b25" />
+              <circle cx="32" cy="22" r="4.5" fill="#f7dc94" />
+              <circle cx="32" cy="47" r="19" fill="none" stroke="url(#knockerGoldL)" stroke-width="6.5" />
+              <circle cx="32" cy="47" r="19" fill="none" stroke="#6f4a17" stroke-width="1" />
+            </svg>
+          </div>
+
+          <!-- Right Door Leaf -->
+          <div class="door-leaf door-leaf--right">
+            <img
+              src="assets/palace-doors.jpg"
+              alt=""
+              class="door-art door-art--right"
+              width="1024"
+              height="1536"
+              fetchpriority="high"
+            >
+            <div class="door-plaque" lang="hi">
+              <span class="door-plaque-text">विवाह</span>
+            </div>
+            <svg class="door-knocker" viewBox="0 0 64 76" width="54" height="64" aria-hidden="true">
+              <defs>
+                <linearGradient id="knockerGoldR" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f7dc94" />
+                  <stop offset="48%" stop-color="#c38f38" />
+                  <stop offset="100%" stop-color="#6b4715" />
+                </linearGradient>
+              </defs>
+              <circle cx="32" cy="22" r="15" fill="url(#knockerGoldR)" stroke="#754f19" stroke-width="1.5" />
+              <circle cx="32" cy="22" r="9" fill="#9a6b25" />
+              <circle cx="32" cy="22" r="4.5" fill="#f7dc94" />
+              <circle cx="32" cy="47" r="19" fill="none" stroke="url(#knockerGoldR)" stroke-width="6.5" />
+              <circle cx="32" cy="47" r="19" fill="none" stroke="#6f4a17" stroke-width="1" />
+            </svg>
+          </div>
+
+          <!-- Center Tap-to-Open Cartouche Button -->
+          <button
+            type="button"
+            class="tap-open-btn"
+            id="openDoorBtn"
+            aria-controls="invitationContent"
+            aria-expanded="false"
+          >
+            <span class="lotus-accent lotus-accent--left" aria-hidden="true">
+              <svg viewBox="0 0 28 24" width="24" height="20">
+                <path d="M14,2 C17,8 17,15 14,21 C11,15 11,8 14,2 Z" fill="#e98498" />
+                <path d="M14,21 C8,18 4,12 5,6 C10,9 12,14 14,21 Z" fill="#f4a8b8" />
+                <path d="M14,21 C20,18 24,12 23,6 C18,9 16,14 14,21 Z" fill="#f4a8b8" />
+                <path d="M14,21 C6,21 1,17 1,12 C6,13 10,16 14,21 Z" fill="#d96b82" />
+                <path d="M14,21 C22,21 27,17 27,12 C22,13 18,16 14,21 Z" fill="#d96b82" />
+              </svg>
+            </span>
+            <span class="tap-open-label">Tap to Open</span>
+            <span class="lotus-accent lotus-accent--right" aria-hidden="true">
+              <svg viewBox="0 0 28 24" width="24" height="20">
+                <path d="M14,2 C17,8 17,15 14,21 C11,15 11,8 14,2 Z" fill="#e98498" />
+                <path d="M14,21 C8,18 4,12 5,6 C10,9 12,14 14,21 Z" fill="#f4a8b8" />
+                <path d="M14,21 C20,18 24,12 23,6 C18,9 16,14 14,21 Z" fill="#f4a8b8" />
+                <path d="M14,21 C6,21 1,17 1,12 C6,13 10,16 14,21 Z" fill="#d96b82" />
+                <path d="M14,21 C22,21 27,17 27,12 C22,13 18,16 14,21 Z" fill="#d96b82" />
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right stone-ivory pillar -->
+      <div class="pillar pillar--right" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <!-- Below-the-fold sections (unlocked after opening the doors) -->
+  <div id="belowSections" hidden>
+    <!-- Section 2: Formal Shubh Patrika Card -->
+    <section class="patrika-section" id="invitation-card" aria-labelledby="patrikaHosts">
+    <!-- Top festive marigold, mango-leaf & brass bell toran -->
+    <div class="toran-banner" aria-hidden="true"></div>
+
+    <div class="patrika-wrapper">
+      <article class="patrika-card" id="patrikaCard">
+        <!-- Scalloped parchment background fill -->
+        <svg
+          class="patrika-frame-svg patrika-frame-fill"
+          viewBox="0 0 500 760"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="patrikaPaper" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#f7dfb8" />
+              <stop offset="14%" stop-color="#fff8eb" />
+              <stop offset="84%" stop-color="#fff6e7" />
+              <stop offset="100%" stop-color="#f3d4a5" />
+            </linearGradient>
+            <clipPath id="patrikaInnerClip" clipPathUnits="objectBoundingBox">
+              <path d="M 0.500,0.047 C 0.576,0.047 0.632,0.097 0.708,0.124 C 0.792,0.153 0.892,0.182 0.892,0.258 C 0.892,0.324 0.840,0.379 0.888,0.432 C 0.836,0.466 0.916,0.539 0.924,0.671 C 0.932,0.805 0.908,0.903 0.764,0.953 C 0.668,0.984 0.572,0.984 0.500,0.984 C 0.428,0.984 0.332,0.984 0.236,0.953 C 0.092,0.903 0.068,0.805 0.076,0.671 C 0.084,0.539 0.164,0.466 0.112,0.432 C 0.160,0.379 0.108,0.324 0.108,0.258 C 0.108,0.182 0.208,0.153 0.292,0.124 C 0.368,0.097 0.424,0.047 0.500,0.047 Z" />
+            </clipPath>
+          </defs>
+          <path
+            d="M250,36 C288,36 316,74 354,94 C396,116 446,138 446,196 C446,246 420,288 444,328 C418,354 458,410 462,510 C466,612 454,686 382,724 C334,748 286,748 250,748 C214,748 166,748 118,724 C46,686 34,612 38,510 C42,410 82,354 56,328 C80,288 54,246 54,196 C54,138 104,116 146,94 C184,74 212,36 250,36 Z"
+            fill="url(#patrikaPaper)"
+          />
+        </svg>
+
+        <!-- Lower pink lotus vines, royal elephants & golden palace pavilion (clipped to frame & blended) -->
+        <div class="patrika-art-clip" aria-hidden="true">
+          <img
+            src="assets/patrika-bottom-art.jpg"
+            alt=""
+            class="patrika-bottom-art"
+            width="1408"
+            height="768"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Card content -->
+        <div class="patrika-content">
+          <div class="patrika-ganesha patrika-reveal">
+            <img
+              src="assets/ganesha-calligraphy.jpg"
+              alt="Calligraphic maroon Lord Ganesha emblem"
+              width="1024"
+              height="1024"
+              loading="lazy"
+            >
+          </div>
+
+          <p class="patrika-shloka patrika-reveal" lang="sa">
+            वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ,<br>
+            निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+          </p>
+
+          <h2 class="patrika-hosts patrika-reveal" id="patrikaHosts">
+            Mr. Hanasraj Tanwar &amp; Mrs. Puspa Devi
+          </h2>
+
+          <p class="patrika-invite patrika-reveal">
+            Cordially request the honor of your presence at the wedding celebration of our beloved son
+          </p>
+
+          <p class="patrika-couple-name patrika-reveal">Kartik</p>
+          <p class="patrika-and patrika-reveal">and</p>
+          <p class="patrika-couple-name patrika-reveal">Priyanshi</p>
+
+          <p class="patrika-daughter patrika-reveal">Daughter of</p>
+          <p class="patrika-bride-parents patrika-reveal">
+            Mr. Mohanlal Solanki &amp; Mrs. Sunita Solanki
+          </p>
+
+          <p class="patrika-hashtag patrika-reveal">#ForeverTogether</p>
+        </div>
+
+        <!-- Metallic golden frame stroke drawn cleanly over the edges -->
+        <svg
+          class="patrika-frame-svg patrika-frame-stroke"
+          viewBox="0 0 500 760"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="patrikaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#c38d38" />
+              <stop offset="28%" stop-color="#f6da8d" />
+              <stop offset="55%" stop-color="#b8812d" />
+              <stop offset="80%" stop-color="#f2d282" />
+              <stop offset="100%" stop-color="#8f5f1a" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M250,36 C288,36 316,74 354,94 C396,116 446,138 446,196 C446,246 420,288 444,328 C418,354 458,410 462,510 C466,612 454,686 382,724 C334,748 286,748 250,748 C214,748 166,748 118,724 C46,686 34,612 38,510 C42,410 82,354 56,328 C80,288 54,246 54,196 C54,138 104,116 146,94 C184,74 212,36 250,36 Z"
+            fill="none"
+            stroke="url(#patrikaGold)"
+            stroke-width="6"
+            vector-effect="non-scaling-stroke"
+          />
+          <path
+            d="M250,45 C284,45 310,82 348,102 C389,124 436,144 436,198 C436,246 412,288 434,328 C408,356 448,410 452,508 C456,606 444,678 376,714 C330,738 284,738 250,738 C216,738 170,738 124,714 C56,678 44,606 48,508 C52,410 92,356 66,328 C88,288 64,246 64,198 C64,144 111,124 152,102 C190,82 216,45 250,45 Z"
+            fill="none"
+            stroke="#c79540"
+            stroke-width="1.35"
+            opacity="0.72"
+            vector-effect="non-scaling-stroke"
+          />
+        </svg>
+
+        <!-- Golden hanging ring + coral-pink silk bow -->
+        <svg class="patrika-bow-svg" viewBox="0 0 320 140" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fbe49f" />
+              <stop offset="48%" stop-color="#c9933c" />
+              <stop offset="100%" stop-color="#7c5215" />
+            </linearGradient>
+            <linearGradient id="silkLoopL" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f6a7ab" />
+              <stop offset="48%" stop-color="#de6f78" />
+              <stop offset="100%" stop-color="#a83b47" />
+            </linearGradient>
+            <linearGradient id="silkLoopR" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#f8b2b6" />
+              <stop offset="50%" stop-color="#df7079" />
+              <stop offset="100%" stop-color="#a93c48" />
+            </linearGradient>
+            <linearGradient id="silkTail" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#d4626c" />
+              <stop offset="65%" stop-color="#ea8d94" />
+              <stop offset="100%" stop-color="#b84853" />
+            </linearGradient>
+          </defs>
+          <!-- Hanging gold ring -->
+          <circle cx="160" cy="24" r="16" fill="none" stroke="url(#ringGold)" stroke-width="5.5" />
+          <circle cx="160" cy="24" r="13.5" fill="none" stroke="#fff3c9" stroke-width="1" opacity="0.7" />
+          <!-- Ribbon tails -->
+          <path d="M148,54 C112,72 64,98 28,118 L48,132 C84,112 124,84 156,64 Z" fill="url(#silkTail)" stroke="#f5c694" stroke-width="1.2" />
+          <path d="M172,54 C208,72 256,98 292,118 L272,132 C236,112 196,84 164,64 Z" fill="url(#silkTail)" stroke="#f5c694" stroke-width="1.2" />
+          <!-- Left & right bow loops -->
+          <path d="M150,46 C118,22 72,22 66,46 C61,68 98,78 148,58 Z" fill="url(#silkLoopL)" stroke="#f6cf9e" stroke-width="1.3" />
+          <path d="M146,48 C118,34 88,36 86,48 C84,58 112,62 146,54 Z" fill="#8b2934" opacity="0.28" />
+          <path d="M170,46 C202,22 248,22 254,46 C259,68 222,78 172,58 Z" fill="url(#silkLoopR)" stroke="#f6cf9e" stroke-width="1.3" />
+          <path d="M174,48 C202,34 232,36 234,48 C236,58 208,62 174,54 Z" fill="#8b2934" opacity="0.28" />
+          <!-- Center silk knot -->
+          <rect x="147" y="39" width="26" height="24" rx="8" fill="url(#silkLoopL)" stroke="#f6cf9e" stroke-width="1.3" />
+          <path d="M153,43 V59 M167,43 V59" stroke="#f9d8dc" stroke-width="1.2" opacity="0.55" />
+        </svg>
+
+        <!-- Cherry blossom floral branch on upper-left curve -->
+        <svg class="patrika-blossom-svg" viewBox="0 0 150 220" aria-hidden="true">
+          <g fill="none" stroke="#6c4138" stroke-linecap="round">
+            <path d="M118,16 C88,34 62,64 56,104 C50,144 64,182 72,210" stroke-width="3.2" />
+            <path d="M84,48 C62,40 42,46 28,58" stroke-width="2" />
+            <path d="M62,92 C40,94 24,108 18,126" stroke-width="2" />
+            <path d="M58,144 C38,150 28,166 30,182" stroke-width="1.8" />
+          </g>
+          <!-- Leaves -->
+          <g fill="#73945d" opacity="0.9">
+            <ellipse cx="96" cy="36" rx="9" ry="4" transform="rotate(-28 96 36)" />
+            <ellipse cx="76" cy="74" rx="9" ry="4" transform="rotate(24 76 74)" />
+            <ellipse cx="44" cy="128" rx="8" ry="3.8" transform="rotate(-35 44 128)" />
+            <ellipse cx="64" cy="172" rx="8" ry="3.8" transform="rotate(25 64 172)" />
+          </g>
+          <!-- Blossom clusters -->
+          <g id="blossomFlowers">
+            <g transform="translate(114 22) scale(0.9)">
+              <circle cx="0" cy="-9" r="6" fill="#ffd9df" />
+              <circle cx="8.5" cy="-3" r="6" fill="#ffc4ce" />
+              <circle cx="5.2" cy="7.5" r="6" fill="#ffd9df" />
+              <circle cx="-5.2" cy="7.5" r="6" fill="#ffc4ce" />
+              <circle cx="-8.5" cy="-3" r="6" fill="#ffd9df" />
+              <circle cx="0" cy="0" r="3.4" fill="#d95f76" />
+            </g>
+            <g transform="translate(76 48) scale(1.05)">
+              <circle cx="0" cy="-9" r="6" fill="#fff0f3" />
+              <circle cx="8.5" cy="-3" r="6" fill="#f7b2bf" />
+              <circle cx="5.2" cy="7.5" r="6" fill="#ffd5dd" />
+              <circle cx="-5.2" cy="7.5" r="6" fill="#f7b2bf" />
+              <circle cx="-8.5" cy="-3" r="6" fill="#fff0f3" />
+              <circle cx="0" cy="0" r="3.6" fill="#c94b63" />
+            </g>
+            <g transform="translate(36 62) scale(0.85)">
+              <circle cx="0" cy="-9" r="6" fill="#ffdce2" />
+              <circle cx="8.5" cy="-3" r="6" fill="#f8b7c4" />
+              <circle cx="5.2" cy="7.5" r="6" fill="#ffdce2" />
+              <circle cx="-5.2" cy="7.5" r="6" fill="#f8b7c4" />
+              <circle cx="-8.5" cy="-3" r="6" fill="#fff0f3" />
+              <circle cx="0" cy="0" r="3.2" fill="#d95f76" />
+            </g>
+            <g transform="translate(56 98) scale(1.08)">
+              <circle cx="0" cy="-9" r="6" fill="#fff0f3" />
+              <circle cx="8.5" cy="-3" r="6" fill="#f4a9b8" />
+              <circle cx="5.2" cy="7.5" r="6" fill="#ffd9df" />
+              <circle cx="-5.2" cy="7.5" r="6" fill="#f4a9b8" />
+              <circle cx="-8.5" cy="-3" r="6" fill="#fff0f3" />
+              <circle cx="0" cy="0" r="3.6" fill="#c94b63" />
+            </g>
+            <g transform="translate(26 124) scale(0.82)">
+              <circle cx="0" cy="-9" r="6" fill="#ffd9df" />
+              <circle cx="8.5" cy="-3" r="6" fill="#f7b2bf" />
+              <circle cx="5.2" cy="7.5" r="6" fill="#ffd9df" />
+              <circle cx="-5.2" cy="7.5" r="6" fill="#f7b2bf" />
+              <circle cx="-8.5" cy="-3" r="6" fill="#fff0f3" />
+              <circle cx="0" cy="0" r="3" fill="#d95f76" />
+            </g>
+            <g transform="translate(56 150) scale(0.92)">
+              <circle cx="0" cy="-9" r="6" fill="#fff0f3" />
+              <circle cx="8.5" cy="-3" r="6" fill="#f7b2bf" />
+              <circle cx="5.2" cy="7.5" r="6" fill="#ffd9df" />
+              <circle cx="-5.2" cy="7.5" r="6" fill="#f7b2bf" />
+              <circle cx="-8.5" cy="-3" r="6" fill="#fff0f3" />
+              <circle cx="0" cy="0" r="3.2" fill="#c94b63" />
+            </g>
+            <g transform="translate(68 194) scale(0.75)">
+              <circle cx="0" cy="-9" r="6" fill="#ffd9df" />
+              <circle cx="8.5" cy="-3" r="6" fill="#f7b2bf" />
+              <circle cx="5.2" cy="7.5" r="6" fill="#ffd9df" />
+              <circle cx="-5.2" cy="7.5" r="6" fill="#f7b2bf" />
+              <circle cx="-8.5" cy="-3" r="6" fill="#fff0f3" />
+              <circle cx="0" cy="0" r="3" fill="#d95f76" />
+            </g>
+          </g>
+        </svg>
+
+        <!-- Pearl & silk tassels on upper-right curve -->
+        <svg class="patrika-tassels-svg" viewBox="0 0 90 190" aria-hidden="true">
+          <defs>
+            <radialGradient id="pearlBead" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="55%" stop-color="#f5e9dc" />
+              <stop offset="100%" stop-color="#c9b09a" />
+            </radialGradient>
+            <linearGradient id="tasselGold" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#b88430" />
+              <stop offset="50%" stop-color="#f5d98a" />
+              <stop offset="100%" stop-color="#9e6d22" />
+            </linearGradient>
+            <linearGradient id="tasselRose" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#a83946" />
+              <stop offset="50%" stop-color="#eb828c" />
+              <stop offset="100%" stop-color="#8c2834" />
+            </linearGradient>
+          </defs>
+          <!-- Shorter left gold tassel -->
+          <circle cx="28" cy="18" r="5" fill="url(#pearlBead)" />
+          <circle cx="28" cy="28" r="4" fill="#d4a048" />
+          <circle cx="28" cy="39" r="6" fill="url(#pearlBead)" />
+          <path d="M22,47 L34,47 L37,56 L19,56 Z" fill="url(#tasselGold)" />
+          <path d="M19,56 L37,56 L42,108 Q28,113 14,108 Z" fill="url(#tasselGold)" />
+          <path d="M23,58 L20,108 M28,58 L28,110 M33,58 L36,108" stroke="#855a19" stroke-width="0.9" opacity="0.55" />
+
+          <!-- Longer right coral-pink tassel -->
+          <circle cx="58" cy="12" r="6" fill="url(#pearlBead)" />
+          <circle cx="58" cy="24" r="4.5" fill="#d4a048" />
+          <circle cx="58" cy="37" r="7.5" fill="url(#pearlBead)" />
+          <circle cx="58" cy="51" r="5.5" fill="url(#pearlBead)" />
+          <circle cx="58" cy="61" r="4" fill="#d4a048" />
+          <path d="M49,66 L67,66 L71,78 L45,78 Z" fill="url(#tasselGold)" />
+          <path d="M45,78 L71,78 L78,164 Q58,172 38,164 Z" fill="url(#tasselRose)" />
+          <path d="M50,80 L45,164 M56,80 L54,167 M62,80 L64,167 M67,80 L72,164" stroke="#6c1a24" stroke-width="1" opacity="0.45" />
+        </svg>
+      </article>
+    </div>
+  </section>
+
+  <!-- Shared SVG Symbols for Section 3 (Jeweled Frames & Corner Garlands) -->
+  <svg aria-hidden="true" class="svg-defs">
+    <defs>
+      <linearGradient id="jewelGold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff0b8" />
+        <stop offset="28%" stop-color="#d5a045" />
+        <stop offset="55%" stop-color="#fce29a" />
+        <stop offset="80%" stop-color="#b47e28" />
+        <stop offset="100%" stop-color="#7c5215" />
+      </linearGradient>
+      <radialGradient id="diamondGem" cx="40%" cy="35%" r="65%">
+        <stop offset="0%" stop-color="#ffffff" />
+        <stop offset="45%" stop-color="#f2f6fa" />
+        <stop offset="78%" stop-color="#d4dee8" />
+        <stop offset="100%" stop-color="#9caab8" />
+      </radialGradient>
+      <linearGradient id="garlandBell" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#7a521b" />
+        <stop offset="40%" stop-color="#f0ce7c" />
+        <stop offset="75%" stop-color="#b98634" />
+        <stop offset="100%" stop-color="#603e12" />
+      </linearGradient>
+    </defs>
+
+    <!-- Ornate Gold & Diamond Jeweled Circular Frame -->
+    <symbol id="jeweledFrame" viewBox="0 0 320 320">
+      <!-- Outer scalloped gold rim -->
+      <circle cx="160" cy="160" r="142" fill="none" stroke="url(#jewelGold)" stroke-width="18" />
+      <circle cx="160" cy="160" r="127" fill="none" stroke="#8a5e1c" stroke-width="2" />
+      <circle cx="160" cy="160" r="151" fill="none" stroke="#9d6d24" stroke-width="2" />
+      <!-- 16 radial jeweled marquise clusters around the ring -->
+      <g id="jewelRing">
+        <g transform="translate(160 160)">
+          <!-- Cardinal & diagonal large marquise diamonds -->
+          <g transform="rotate(0)">
+            <ellipse cx="0" cy="-143" rx="13" ry="16" fill="url(#jewelGold)" stroke="#7c5215" stroke-width="1.2" />
+            <path d="M0,-154 L7,-143 L0,-132 L-7,-143 Z" fill="url(#diamondGem)" stroke="#b3c0cd" stroke-width="0.8" />
+            <circle cx="-13" cy="-141" r="4.5" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+            <circle cx="13" cy="-141" r="4.5" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+          </g>
+          <g transform="rotate(45)">
+            <ellipse cx="0" cy="-143" rx="12" ry="15" fill="url(#jewelGold)" stroke="#7c5215" stroke-width="1.2" />
+            <path d="M0,-153 L6.5,-143 L0,-133 L-6.5,-143 Z" fill="url(#diamondGem)" stroke="#b3c0cd" stroke-width="0.8" />
+            <circle cx="-12" cy="-141" r="4" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+            <circle cx="12" cy="-141" r="4" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+          </g>
+          <g transform="rotate(90)">
+            <ellipse cx="0" cy="-143" rx="13" ry="16" fill="url(#jewelGold)" stroke="#7c5215" stroke-width="1.2" />
+            <path d="M0,-154 L7,-143 L0,-132 L-7,-143 Z" fill="url(#diamondGem)" stroke="#b3c0cd" stroke-width="0.8" />
+            <circle cx="-13" cy="-141" r="4.5" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+            <circle cx="13" cy="-141" r="4.5" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+          </g>
+          <g transform="rotate(135)">
+            <ellipse cx="0" cy="-143" rx="12" ry="15" fill="url(#jewelGold)" stroke="#7c5215" stroke-width="1.2" />
+            <path d="M0,-153 L6.5,-143 L0,-133 L-6.5,-143 Z" fill="url(#diamondGem)" stroke="#b3c0cd" stroke-width="0.8" />
+            <circle cx="-12" cy="-141" r="4" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+            <circle cx="12" cy="-141" r="4" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+          </g>
+          <g transform="rotate(180)">
+            <ellipse cx="0" cy="-143" rx="13" ry="16" fill="url(#jewelGold)" stroke="#7c5215" stroke-width="1.2" />
+            <path d="M0,-154 L7,-143 L0,-132 L-7,-143 Z" fill="url(#diamondGem)" stroke="#b3c0cd" stroke-width="0.8" />
+            <circle cx="-13" cy="-141" r="4.5" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+            <circle cx="13" cy="-141" r="4.5" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+          </g>
+          <g transform="rotate(225)">
+            <ellipse cx="0" cy="-143" rx="12" ry="15" fill="url(#jewelGold)" stroke="#7c5215" stroke-width="1.2" />
+            <path d="M0,-153 L6.5,-143 L0,-133 L-6.5,-143 Z" fill="url(#diamondGem)" stroke="#b3c0cd" stroke-width="0.8" />
+            <circle cx="-12" cy="-141" r="4" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+            <circle cx="12" cy="-141" r="4" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+          </g>
+          <g transform="rotate(270)">
+            <ellipse cx="0" cy="-143" rx="13" ry="16" fill="url(#jewelGold)" stroke="#7c5215" stroke-width="1.2" />
+            <path d="M0,-154 L7,-143 L0,-132 L-7,-143 Z" fill="url(#diamondGem)" stroke="#b3c0cd" stroke-width="0.8" />
+            <circle cx="-13" cy="-141" r="4.5" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+            <circle cx="13" cy="-141" r="4.5" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+          </g>
+          <g transform="rotate(315)">
+            <ellipse cx="0" cy="-143" rx="12" ry="15" fill="url(#jewelGold)" stroke="#7c5215" stroke-width="1.2" />
+            <path d="M0,-153 L6.5,-143 L0,-133 L-6.5,-143 Z" fill="url(#diamondGem)" stroke="#b3c0cd" stroke-width="0.8" />
+            <circle cx="-12" cy="-141" r="4" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+            <circle cx="12" cy="-141" r="4" fill="url(#diamondGem)" stroke="#c79540" stroke-width="1" />
+          </g>
+          <!-- Intermediate smaller studs -->
+          <g transform="rotate(22.5)"><circle cx="0" cy="-142" r="7" fill="url(#jewelGold)" /><circle cx="0" cy="-142" r="4.2" fill="url(#diamondGem)" /></g>
+          <g transform="rotate(67.5)"><circle cx="0" cy="-142" r="7" fill="url(#jewelGold)" /><circle cx="0" cy="-142" r="4.2" fill="url(#diamondGem)" /></g>
+          <g transform="rotate(112.5)"><circle cx="0" cy="-142" r="7" fill="url(#jewelGold)" /><circle cx="0" cy="-142" r="4.2" fill="url(#diamondGem)" /></g>
+          <g transform="rotate(157.5)"><circle cx="0" cy="-142" r="7" fill="url(#jewelGold)" /><circle cx="0" cy="-142" r="4.2" fill="url(#diamondGem)" /></g>
+          <g transform="rotate(202.5)"><circle cx="0" cy="-142" r="7" fill="url(#jewelGold)" /><circle cx="0" cy="-142" r="4.2" fill="url(#diamondGem)" /></g>
+          <g transform="rotate(247.5)"><circle cx="0" cy="-142" r="7" fill="url(#jewelGold)" /><circle cx="0" cy="-142" r="4.2" fill="url(#diamondGem)" /></g>
+          <g transform="rotate(292.5)"><circle cx="0" cy="-142" r="7" fill="url(#jewelGold)" /><circle cx="0" cy="-142" r="4.2" fill="url(#diamondGem)" /></g>
+          <g transform="rotate(337.5)"><circle cx="0" cy="-142" r="7" fill="url(#jewelGold)" /><circle cx="0" cy="-142" r="4.2" fill="url(#diamondGem)" /></g>
+        </g>
+      </g>
+    </symbol>
+
+    <!-- Corner Jasmine & Rose Garland with Hanging Brass Bells -->
+    <symbol id="cornerGarlandTop" viewBox="0 0 180 220">
+      <!-- Greenery leaves framing top-left corner -->
+      <g fill="#5b7c35">
+        <ellipse cx="26" cy="24" rx="18" ry="6" transform="rotate(-12 26 24)" />
+        <ellipse cx="58" cy="18" rx="18" ry="6" transform="rotate(8 58 18)" />
+        <ellipse cx="96" cy="18" rx="17" ry="5.5" transform="rotate(16 96 18)" />
+        <ellipse cx="136" cy="24" rx="16" ry="5" transform="rotate(24 136 24)" />
+        <ellipse cx="18" cy="56" rx="17" ry="5.5" transform="rotate(75 18 56)" />
+        <ellipse cx="16" cy="96" rx="17" ry="5.5" transform="rotate(88 16 96)" />
+        <ellipse cx="18" cy="138" rx="16" ry="5" transform="rotate(98 18 138)" />
+      </g>
+      <g fill="#7d9d4e">
+        <ellipse cx="42" cy="30" rx="14" ry="4.5" transform="rotate(22 42 30)" />
+        <ellipse cx="78" cy="24" rx="14" ry="4.5" transform="rotate(-18 78 24)" />
+        <ellipse cx="118" cy="24" rx="13" ry="4.2" transform="rotate(-14 118 24)" />
+        <ellipse cx="26" cy="76" rx="14" ry="4.5" transform="rotate(64 26 76)" />
+        <ellipse cx="24" cy="116" rx="13" ry="4.2" transform="rotate(72 24 116)" />
+      </g>
+      <!-- Jasmine flower strands hanging -->
+      <g fill="#fffcf4" stroke="#e4d6be" stroke-width="0.6">
+        <circle cx="48" cy="48" r="4" /><circle cx="48" cy="60" r="3.8" /><circle cx="48" cy="72" r="3.5" />
+        <circle cx="48" cy="84" r="3.5" /><circle cx="48" cy="96" r="3.2" />
+        <circle cx="88" cy="42" r="3.8" /><circle cx="88" cy="54" r="3.5" /><circle cx="88" cy="66" r="3.2" />
+        <circle cx="30" cy="148" r="3.5" /><circle cx="30" cy="160" r="3.2" />
+      </g>
+      <!-- Hanging double brass temple bell + pink lotus tassel -->
+      <line x1="66" y1="24" x2="66" y2="56" stroke="#8a6122" stroke-width="2" stroke-dasharray="3 2" />
+      <path d="M58,58 C58,53 74,53 74,58 L78,74 C80,78 84,80 84,83 L48,83 C48,80 52,78 54,74 Z" fill="url(#garlandBell)" />
+      <line x1="66" y1="83" x2="66" y2="100" stroke="#8a6122" stroke-width="1.8" />
+      <path d="M56,104 C56,98 76,98 76,104 L81,122 C83,127 87,130 87,133 L45,133 C45,130 49,127 51,122 Z" fill="url(#garlandBell)" />
+      <ellipse cx="66" cy="133" rx="21" ry="3.2" fill="#634214" />
+      <!-- Pink lotus bulb & silk tassel below bell -->
+      <circle cx="66" cy="148" r="10" fill="#f395aa" stroke="#cf5b76" stroke-width="1" />
+      <path d="M58,158 L74,158 L80,188 Q66,193 52,188 Z" fill="#e87b92" />
+      <!-- Pink & cream roses -->
+      <g transform="translate(26 26)"><circle r="11" fill="#ffd8df" /><circle r="6" fill="#f293a6" /><circle r="2.5" fill="#d86077" /></g>
+      <g transform="translate(70 24)"><circle r="10" fill="#fff3e6" /><circle r="5" fill="#f4b795" /></g>
+      <g transform="translate(110 24)"><circle r="9" fill="#ffd8df" /><circle r="4.5" fill="#ef8da1" /></g>
+      <g transform="translate(22 72)"><circle r="10" fill="#fff3e6" /><circle r="5" fill="#f4b795" /></g>
+      <g transform="translate(22 114)"><circle r="9" fill="#ffd8df" /><circle r="4.5" fill="#ef8da1" /></g>
+    </symbol>
+
+      <!-- Bottom corner floral L-garland -->
+    <symbol id="cornerGarlandBottom" viewBox="0 0 160 160">
+      <g fill="#5b7c35">
+        <ellipse cx="20" cy="132" rx="16" ry="5.5" transform="rotate(-78 20 132)" />
+        <ellipse cx="22" cy="96" rx="16" ry="5.5" transform="rotate(-86 22 96)" />
+        <ellipse cx="24" cy="60" rx="15" ry="5" transform="rotate(-94 24 60)" />
+        <ellipse cx="28" cy="28" rx="14" ry="4.5" transform="rotate(-100 28 28)" />
+        <ellipse cx="48" cy="140" rx="16" ry="5.5" transform="rotate(8 48 140)" />
+        <ellipse cx="86" cy="142" rx="16" ry="5.5" transform="rotate(4 86 142)" />
+        <ellipse cx="124" cy="140" rx="15" ry="5" transform="rotate(-6 124 140)" />
+      </g>
+      <g fill="#7d9d4e">
+        <ellipse cx="34" cy="112" rx="13" ry="4.2" transform="rotate(-48 34 112)" />
+        <ellipse cx="36" cy="78" rx="12" ry="4" transform="rotate(-55 36 78)" />
+        <ellipse cx="66" cy="128" rx="13" ry="4.2" transform="rotate(-24 66 128)" />
+        <ellipse cx="104" cy="130" rx="12" ry="4" transform="rotate(-16 104 130)" />
+      </g>
+      <g transform="translate(26 134)"><circle r="11" fill="#ffd8df" /><circle r="6" fill="#f293a6" /><circle r="2.5" fill="#d86077" /></g>
+      <g transform="translate(24 92)"><circle r="9" fill="#fff3e6" /><circle r="4.5" fill="#f4b795" /></g>
+      <g transform="translate(66 136)"><circle r="9.5" fill="#fff3e6" /><circle r="4.5" fill="#f4b795" /></g>
+      <g transform="translate(104 136)"><circle r="8.5" fill="#ffd8df" /><circle r="4" fill="#ef8da1" /></g>
+      <g fill="#fffcf4" stroke="#e4d6be" stroke-width="0.6">
+        <circle cx="28" cy="52" r="3.5" /><circle cx="38" cy="118" r="3.5" /><circle cx="84" cy="124" r="3.5" />
+      </g>
+    </symbol>
+
+    <!-- Polaroid corner floral bouquet -->
+    <symbol id="polaroidBouquet" viewBox="0 0 90 76">
+      <g fill="#6d8f46">
+        <ellipse cx="18" cy="24" rx="13" ry="4.5" transform="rotate(-76 18 24)" />
+        <ellipse cx="26" cy="36" rx="12" ry="4.2" transform="rotate(-48 26 36)" />
+        <ellipse cx="50" cy="60" rx="13" ry="4.5" transform="rotate(-8 50 60)" />
+        <ellipse cx="66" cy="64" rx="12" ry="4" transform="rotate(6 66 64)" />
+      </g>
+      <g transform="translate(20 52)">
+        <circle r="13" fill="#ffd2dc" />
+        <circle r="8" fill="#f28aa0" />
+        <circle r="3.5" fill="#c94b63" />
+      </g>
+      <g transform="translate(38 56)">
+        <circle r="9" fill="#fff3e4" />
+        <circle r="4.5" fill="#efc38e" />
+      </g>
+      <g transform="translate(14 34)">
+        <circle r="7.5" fill="#fff3e4" />
+        <circle r="3.5" fill="#efc38e" />
+      </g>
+    </symbol>
+
+    <!-- Ritual Card Top/Bottom Pink Lotus & Jasmine Medallion -->
+    <symbol id="ritualLotusCluster" viewBox="0 0 180 76">
+      <g fill="#5b7c35">
+        <ellipse cx="44" cy="48" rx="16" ry="5" transform="rotate(-24 44 48)" />
+        <ellipse cx="62" cy="40" rx="16" ry="5" transform="rotate(-14 62 40)" />
+        <ellipse cx="136" cy="48" rx="16" ry="5" transform="rotate(24 136 48)" />
+        <ellipse cx="118" cy="40" rx="16" ry="5" transform="rotate(14 118 40)" />
+        <ellipse cx="90" cy="54" rx="18" ry="6" />
+      </g>
+      <!-- Left & Right Jasmine Blossoms -->
+      <g transform="translate(52 40)">
+        <circle cx="0" cy="-7" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle cx="7" cy="-2" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle cx="4" cy="6" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle cx="-4" cy="6" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle cx="-7" cy="-2" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle r="3" fill="#e5a93c" />
+      </g>
+      <g transform="translate(128 40)">
+        <circle cx="0" cy="-7" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle cx="7" cy="-2" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle cx="4" cy="6" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle cx="-4" cy="6" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle cx="-7" cy="-2" r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" />
+        <circle r="3" fill="#e5a93c" />
+      </g>
+      <!-- Center Layered Pink Lotus -->
+      <g transform="translate(90 36)">
+        <path d="M0,-28 C9,-14 9,4 0,16 C-9,4 -9,-14 0,-28 Z" fill="#ec6f8c" />
+        <path d="M0,16 C-16,10 -24,-6 -20,-20 C-9,-14 -4,-1 0,16 Z" fill="#f59ab0" />
+        <path d="M0,16 C16,10 24,-6 20,-20 C9,-14 4,-1 0,16 Z" fill="#f59ab0" />
+        <path d="M0,16 C-22,16 -32,6 -30,-8 C-18,-5 -9,4 0,16 Z" fill="#df5b7b" />
+        <path d="M0,16 C22,16 32,6 30,-8 C18,-5 9,4 0,16 Z" fill="#df5b7b" />
+        <path d="M-18,14 Q0,20 18,14" fill="none" stroke="#5b7c35" stroke-width="2.5" stroke-linecap="round" />
+      </g>
+    </symbol>
+
+    <!-- Ritual Card Side Jasmine Sprig -->
+    <symbol id="ritualSideSprig" viewBox="0 0 44 100">
+      <path d="M8,92 C14,66 18,38 28,12" fill="none" stroke="#5b7c35" stroke-width="2" stroke-linecap="round" />
+      <g fill="#6d8f46">
+        <ellipse cx="14" cy="70" rx="8" ry="3.2" transform="rotate(-40 14 70)" />
+        <ellipse cx="22" cy="48" rx="8" ry="3.2" transform="rotate(-25 22 48)" />
+        <ellipse cx="28" cy="24" rx="7.5" ry="3" transform="rotate(-15 28 24)" />
+      </g>
+      <g transform="translate(12 72)"><circle r="5.5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" /><circle r="2.2" fill="#e5a93c" /></g>
+      <g transform="translate(18 46)"><circle r="6" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" /><circle r="2.4" fill="#e5a93c" /></g>
+      <g transform="translate(26 22)"><circle r="5" fill="#fffcf5" stroke="#e4d6c0" stroke-width="0.6" /><circle r="2" fill="#e5a93c" /></g>
+    </symbol>
+
+    <!-- Golden Nose-Down Timeline Airplane -->
+    <symbol id="goldenPlane" viewBox="0 0 48 56">
+      <path
+        d="M24,52 C22.5,52 21,47 20.5,38 L4,24 L4,19 L20.5,25 L21.5,11 L15,5 L15,2 L24,5 L33,2 L33,5 L26.5,11 L27.5,25 L44,19 L44,24 L27.5,38 C27,47 25.5,52 24,52 Z"
+        fill="url(#jewelGold)"
+        stroke="#7a5116"
+        stroke-width="1.2"
+        stroke-linejoin="round"
+      />
+    </symbol>
+  </svg>
+
+  <!-- Section 3: Meet The Couple -->
+  <section class="couple-section" id="meet-the-couple" aria-labelledby="coupleSectionHeading">
+    <!-- Top Crimson Marquee Ribbon -->
+    <div class="crimson-ribbon" aria-hidden="true">
+      <div class="crimson-ribbon-track">
+        <span>SHUBH VIVAH</span><span class="ribbon-star">✦</span>
+        <span>SAVE THE DATE</span><span class="ribbon-star">✦</span>
+        <span>AASHIRWAD &amp; BLESSINGS</span><span class="ribbon-star">✦</span>
+        <span>SACRED UNION</span><span class="ribbon-star">✦</span>
+        <span>TOGETHER FOREVER</span>
+      </div>
+    </div>
+
+    <div class="couple-stage">
+      <!-- Top corner jasmine & bell garlands -->
+      <svg class="couple-garland couple-garland--top-left" viewBox="0 0 180 220" aria-hidden="true">
+        <use href="#cornerGarlandTop" />
+      </svg>
+      <svg class="couple-garland couple-garland--top-right" viewBox="0 0 180 220" aria-hidden="true">
+        <use href="#cornerGarlandTop" />
+      </svg>
+
+      <!-- Section heading -->
+      <header class="couple-header">
+        <p class="couple-script">Getting to Know Us</p>
+        <h2 class="couple-heading" id="coupleSectionHeading">Meet The Couple</h2>
+        <span class="couple-rule" aria-hidden="true"></span>
+        <p class="couple-sub">Two hearts, one beautiful journey together.</p>
+        <p class="couple-tag">#ForeverTogether</p>
+      </header>
+
+      <!-- Groom & Bride Portrait Showcase -->
+      <div class="couple-grid">
+        <!-- Groom Card -->
+        <article class="person-card">
+          <div class="jeweled-portrait">
+            <div class="portrait-slot" role="img" aria-label="Portrait placeholder for the Groom, Kartik">
+              <!-- Replace this placeholder inner block with <img src="assets/groom.jpg" alt="Kartik"> -->
+              <div class="portrait-placeholder">
+                <svg class="portrait-silhouette" viewBox="0 0 80 80" width="64" height="64" aria-hidden="true">
+                  <circle cx="40" cy="27" r="14" fill="currentColor" opacity="0.22" />
+                  <path d="M16,68 C16,50 64,50 64,68" fill="currentColor" opacity="0.18" />
+                </svg>
+                <span class="placeholder-monogram">K</span>
+                <span class="placeholder-caption">Groom Photo Placeholder</span>
+              </div>
+            </div>
+            <svg class="jeweled-frame-svg" viewBox="0 0 320 320" aria-hidden="true">
+              <use href="#jeweledFrame" />
+            </svg>
+          </div>
+          <p class="person-role">THE GROOM</p>
+          <h3 class="person-name">Kartik</h3>
+          <p class="person-parents">Son of Mr. Hanasraj Tanwar &amp; Mrs. Puspa Devi</p>
+        </article>
+
+        <!-- Center delicate divider -->
+        <div class="couple-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <svg class="divider-flower" viewBox="0 0 36 36" width="28" height="28">
+            <g transform="translate(18 18)" fill="none" stroke="#c88d7c" stroke-width="1.2">
+              <ellipse rx="3.5" ry="9" transform="rotate(0)" />
+              <ellipse rx="3.5" ry="9" transform="rotate(45)" />
+              <ellipse rx="3.5" ry="9" transform="rotate(90)" />
+              <ellipse rx="3.5" ry="9" transform="rotate(135)" />
+              <circle r="3" fill="#e5b887" stroke="#b67d46" />
+            </g>
+          </svg>
+          <span class="divider-line"></span>
+        </div>
+
+        <!-- Bride Card -->
+        <article class="person-card">
+          <div class="jeweled-portrait">
+            <div class="portrait-slot" role="img" aria-label="Portrait placeholder for the Bride, Priyanshi">
+              <!-- Replace this placeholder inner block with <img src="assets/bride.jpg" alt="Priyanshi"> -->
+              <div class="portrait-placeholder">
+                <svg class="portrait-silhouette" viewBox="0 0 80 80" width="64" height="64" aria-hidden="true">
+                  <circle cx="40" cy="27" r="14" fill="currentColor" opacity="0.22" />
+                  <path d="M16,68 C16,50 64,50 64,68" fill="currentColor" opacity="0.18" />
+                </svg>
+                <span class="placeholder-monogram">P</span>
+                <span class="placeholder-caption">Bride Photo Placeholder</span>
+              </div>
+            </div>
+            <svg class="jeweled-frame-svg" viewBox="0 0 320 320" aria-hidden="true">
+              <use href="#jeweledFrame" />
+            </svg>
+          </div>
+          <p class="person-role">THE BRIDE</p>
+          <h3 class="person-name">Priyanshi</h3>
+          <p class="person-parents">Daughter of Mr. Mohanlal Solanki &amp; Mrs. Sunita Solanki</p>
+        </article>
+      </div>
+
+      <!-- Bottom poetic quote -->
+      <blockquote class="couple-quote">
+        “Two hearts, one beautiful journey — tied with a sacred thread and a garland of jasmine.”
+      </blockquote>
+
+      <!-- Bottom corner floral garlands -->
+      <svg class="couple-garland couple-garland--bottom-left" viewBox="0 0 160 160" aria-hidden="true">
+        <use href="#cornerGarlandBottom" />
+      </svg>
+      <svg class="couple-garland couple-garland--bottom-right" viewBox="0 0 160 160" aria-hidden="true">
+        <use href="#cornerGarlandBottom" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- Section 4: Save The Date (Interactive Golden Scratch Card) -->
+  <section class="save-date-section" id="save-the-date" aria-labelledby="saveDateHeading">
+    <div class="pink-toran-banner" aria-hidden="true"></div>
+
+    <div class="save-date-stage">
+      <header class="save-date-header">
+        <p class="save-script">A Little Surprise</p>
+        <h2 class="save-heading" id="saveDateHeading">Save The Date</h2>
+        <p class="save-sub">Scratch the golden card below to uncover the day our forever begins.</p>
+      </header>
+
+      <div class="scratch-card-wrap" id="scratchCardWrap">
+        <!-- Revealed wedding date card underneath the foil -->
+        <div class="scratch-underlay" id="scratchUnderlay" aria-hidden="true">
+          <svg class="scratch-corner-floral" viewBox="0 0 160 160" aria-hidden="true">
+            <use href="#cornerGarlandBottom" />
+          </svg>
+          <div class="save-date-lockup">
+            <span class="save-day">WEDNESDAY</span>
+            <span class="save-num">10</span>
+            <span class="save-month">February 2027</span>
+          </div>
+        </div>
+
+        <!-- Golden scratchable foil layer -->
+        <canvas
+          class="scratch-canvas"
+          id="scratchCanvas"
+          aria-label="Golden scratch card covering the wedding date. Swipe or tap the Reveal Date button below."
+        ></canvas>
+      </div>
+
+      <div class="scratch-footer">
+        <p class="swipe-cue" id="swipeCue">GENTLY SWIPE TO REVEAL</p>
+        <div class="swipe-rule" aria-hidden="true">
+          <span class="swipe-line"></span>
+          <span class="swipe-diamond">✦</span>
+          <span class="swipe-line"></span>
+        </div>
+        <button type="button" class="tap-reveal-btn" id="revealDateBtn">
+          Tap to Reveal Date
+        </button>
+      </div>
+
+      <!-- Live Countdown to 10 February 2027 -->
+      <div class="countdown-block" id="countdownBlock" aria-label="Countdown to February 10, 2027">
+        <p class="countdown-intro">The start of a beautiful journey…</p>
+        <div class="countdown-track">
+          <div class="countdown-unit">
+            <div class="countdown-box" id="cdDays">00</div>
+            <span class="countdown-label">DAYS</span>
+          </div>
+          <div class="countdown-unit">
+            <div class="countdown-box" id="cdHours">00</div>
+            <span class="countdown-label">HOURS</span>
+          </div>
+          <div class="countdown-unit">
+            <div class="countdown-box" id="cdMinutes">00</div>
+            <span class="countdown-label">MINUTES</span>
+          </div>
+          <div class="countdown-unit">
+            <div class="countdown-box" id="cdSeconds">00</div>
+            <span class="countdown-label">SECONDS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Blessed Moments (Polaroid Gallery) -->
+  <section class="moments-section" id="blessed-moments" aria-labelledby="momentsHeading">
+    <div class="pink-toran-banner" aria-hidden="true"></div>
+
+    <div class="moments-stage">
+      <header class="moments-header">
+        <p class="moments-script">Memories to treasure</p>
+        <h2 class="moments-heading" id="momentsHeading">Blessed Moments</h2>
+        <p class="moments-sub">
+          Every smile, every laugh, every stolen glance — captured forever.
+        </p>
+      </header>
+
+      <div class="polaroid-gallery-wrap">
+        <!-- Curved clothes-line string with fairy lights -->
+        <svg class="polaroid-string-svg" viewBox="0 0 1200 72" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            d="M0,18 Q180,42 360,24 T720,26 T1080,22 L1200,18"
+            fill="none"
+            stroke="#6a4635"
+            stroke-width="2"
+          />
+          <circle cx="145" cy="31" r="4" fill="#fff6b8" />
+          <circle cx="310" cy="28" r="4" fill="#fff6b8" />
+          <circle cx="490" cy="22" r="4" fill="#fff6b8" />
+          <circle cx="660" cy="28" r="4" fill="#fff6b8" />
+          <circle cx="850" cy="23" r="4" fill="#fff6b8" />
+          <circle cx="1030" cy="23" r="4" fill="#fff6b8" />
+        </svg>
+
+        <div class="polaroid-track" id="polaroidTrack" tabindex="0" role="region" aria-label="Couple moments photo gallery">
+          <figure class="polaroid-card polaroid-card--tilt-a">
+            <span class="polaroid-pin" aria-hidden="true"></span>
+            <div class="polaroid-photo" role="img" aria-label="Moment 1 photo placeholder">
+              <!-- Replace with <img src="assets/moment-1.jpg" alt="Kartik and Priyanshi smiling together"> -->
+              <div class="polaroid-placeholder">
+                <span class="polaroid-ph-num">01</span>
+                <span class="polaroid-ph-label">Photo Placeholder</span>
+              </div>
+            </div>
+            <figcaption class="visually-hidden">Couple moment 1</figcaption>
+            <svg class="polaroid-bouquet" viewBox="0 0 90 76" aria-hidden="true">
+              <use href="#polaroidBouquet" />
+            </svg>
+          </figure>
+
+          <figure class="polaroid-card polaroid-card--tilt-b">
+            <span class="polaroid-pin" aria-hidden="true"></span>
+            <div class="polaroid-photo" role="img" aria-label="Moment 2 photo placeholder">
+              <!-- Replace with <img src="assets/moment-2.jpg" alt="Kartik and Priyanshi walking under golden arches"> -->
+              <div class="polaroid-placeholder">
+                <span class="polaroid-ph-num">02</span>
+                <span class="polaroid-ph-label">Photo Placeholder</span>
+              </div>
+            </div>
+            <figcaption class="visually-hidden">Couple moment 2</figcaption>
+            <svg class="polaroid-bouquet" viewBox="0 0 90 76" aria-hidden="true">
+              <use href="#polaroidBouquet" />
+            </svg>
+          </figure>
+
+          <figure class="polaroid-card polaroid-card--tilt-c">
+            <span class="polaroid-pin" aria-hidden="true"></span>
+            <div class="polaroid-photo" role="img" aria-label="Moment 3 photo placeholder">
+              <!-- Replace with <img src="assets/moment-3.jpg" alt="Kartik and Priyanshi seated by candlelight"> -->
+              <div class="polaroid-placeholder">
+                <span class="polaroid-ph-num">03</span>
+                <span class="polaroid-ph-label">Photo Placeholder</span>
+              </div>
+            </div>
+            <figcaption class="visually-hidden">Couple moment 3</figcaption>
+            <svg class="polaroid-bouquet" viewBox="0 0 90 76" aria-hidden="true">
+              <use href="#polaroidBouquet" />
+            </svg>
+          </figure>
+
+          <figure class="polaroid-card polaroid-card--tilt-d">
+            <span class="polaroid-pin" aria-hidden="true"></span>
+            <div class="polaroid-photo" role="img" aria-label="Moment 4 photo placeholder">
+              <!-- Replace with <img src="assets/moment-4.jpg" alt="Kartik and Priyanshi embracing warmly"> -->
+              <div class="polaroid-placeholder">
+                <span class="polaroid-ph-num">04</span>
+                <span class="polaroid-ph-label">Photo Placeholder</span>
+              </div>
+            </div>
+            <figcaption class="visually-hidden">Couple moment 4</figcaption>
+            <svg class="polaroid-bouquet" viewBox="0 0 90 76" aria-hidden="true">
+              <use href="#polaroidBouquet" />
+            </svg>
+          </figure>
+        </div>
+
+        <div class="polaroid-nav">
+          <button type="button" class="polaroid-nav-btn" id="polaroidPrev" aria-label="Previous photos">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+          <button type="button" class="polaroid-nav-btn" id="polaroidNext" aria-label="Next photos">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Celebrations — The Wedding Rituals -->
+  <section class="rituals-section" id="wedding-rituals" aria-labelledby="ritualsHeading">
+    <div class="rituals-stage">
+      <header class="rituals-header">
+        <p class="rituals-script">Celebrations</p>
+        <h2 class="rituals-heading" id="ritualsHeading">The Wedding Rituals</h2>
+        <span class="rituals-diamond" aria-hidden="true">✦</span>
+      </header>
+
+      <div class="rituals-timeline" id="ritualsTimeline">
+        <!-- Vertical golden track & scroll-driven airplane -->
+        <div class="timeline-rail" id="timelineRail" aria-hidden="true">
+          <span class="timeline-line"></span>
+          <div class="timeline-plane" id="timelinePlane">
+            <svg viewBox="0 0 48 56" width="38" height="44">
+              <use href="#goldenPlane" />
+            </svg>
+          </div>
+        </div>
+
+        <ol class="rituals-list">
+          <!-- Event 1: Ganpati Sthapana -->
+          <li class="ritual-row">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="ritual-card">
+              <svg class="ritual-frame-svg ritual-frame-bg" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="ritualPaper" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#f7dfb8" />
+                    <stop offset="16%" stop-color="#fff8eb" />
+                    <stop offset="84%" stop-color="#fff6e6" />
+                    <stop offset="100%" stop-color="#f3d4a5" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="url(#ritualPaper)"
+                />
+              </svg>
+              <img src="assets/ganesha-calligraphy.jpg" alt="" class="ritual-watermark" width="1024" height="1024" loading="lazy" aria-hidden="true">
+
+              <div class="ritual-card-content">
+                <p class="ritual-tag">EVENT 1</p>
+                <h3 class="ritual-title">GANPATI STHAPANA</h3>
+                <span class="ritual-title-rule" aria-hidden="true">✦</span>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>31 Jan 2027 &middot; 8:00 AM</span>
+                </p>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                  <span>Niwas Sthan</span>
+                </p>
+              </div>
+
+              <svg class="ritual-frame-svg ritual-frame-stroke" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="none"
+                  stroke="url(#patrikaGold)"
+                  stroke-width="5.5"
+                  vector-effect="non-scaling-stroke"
+                />
+              </svg>
+              <svg class="ritual-lotus ritual-lotus--top" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-lotus ritual-lotus--bottom" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-sprig ritual-sprig--left" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+              <svg class="ritual-sprig ritual-sprig--right" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+            </article>
+          </li>
+
+          <!-- Event 2: Haldi -->
+          <li class="ritual-row">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="ritual-card">
+              <svg class="ritual-frame-svg ritual-frame-bg" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="url(#ritualPaper)"
+                />
+              </svg>
+              <img src="assets/ganesha-calligraphy.jpg" alt="" class="ritual-watermark" width="1024" height="1024" loading="lazy" aria-hidden="true">
+
+              <div class="ritual-card-content">
+                <p class="ritual-tag">EVENT 2</p>
+                <h3 class="ritual-title">HALDI</h3>
+                <span class="ritual-title-rule" aria-hidden="true">✦</span>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>9 Feb 2027 &middot; 10:15 AM</span>
+                </p>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                  <span>Opera Garden</span>
+                </p>
+              </div>
+
+              <svg class="ritual-frame-svg ritual-frame-stroke" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="none"
+                  stroke="url(#patrikaGold)"
+                  stroke-width="5.5"
+                  vector-effect="non-scaling-stroke"
+                />
+              </svg>
+              <svg class="ritual-lotus ritual-lotus--top" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-lotus ritual-lotus--bottom" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-sprig ritual-sprig--left" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+              <svg class="ritual-sprig ritual-sprig--right" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+            </article>
+          </li>
+
+          <!-- Event 3: Sangeet -->
+          <li class="ritual-row">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="ritual-card">
+              <svg class="ritual-frame-svg ritual-frame-bg" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="url(#ritualPaper)"
+                />
+              </svg>
+              <img src="assets/ganesha-calligraphy.jpg" alt="" class="ritual-watermark" width="1024" height="1024" loading="lazy" aria-hidden="true">
+
+              <div class="ritual-card-content">
+                <p class="ritual-tag">EVENT 3</p>
+                <h3 class="ritual-title">SANGEET</h3>
+                <span class="ritual-title-rule" aria-hidden="true">✦</span>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>9 Feb 2027 &middot; 6:15 PM</span>
+                </p>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                  <span>Opera Garden</span>
+                </p>
+              </div>
+
+              <svg class="ritual-frame-svg ritual-frame-stroke" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="none"
+                  stroke="url(#patrikaGold)"
+                  stroke-width="5.5"
+                  vector-effect="non-scaling-stroke"
+                />
+              </svg>
+              <svg class="ritual-lotus ritual-lotus--top" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-lotus ritual-lotus--bottom" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-sprig ritual-sprig--left" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+              <svg class="ritual-sprig ritual-sprig--right" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+            </article>
+          </li>
+
+          <!-- Event 4: Ring Ceremony -->
+          <li class="ritual-row">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="ritual-card">
+              <svg class="ritual-frame-svg ritual-frame-bg" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="url(#ritualPaper)"
+                />
+              </svg>
+              <img src="assets/ganesha-calligraphy.jpg" alt="" class="ritual-watermark" width="1024" height="1024" loading="lazy" aria-hidden="true">
+
+              <div class="ritual-card-content">
+                <p class="ritual-tag">EVENT 4</p>
+                <h3 class="ritual-title">RING CEREMONY</h3>
+                <span class="ritual-title-rule" aria-hidden="true">✦</span>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>9 Feb 2027 &middot; 7:15 PM</span>
+                </p>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                  <span>Opera Garden</span>
+                </p>
+              </div>
+
+              <svg class="ritual-frame-svg ritual-frame-stroke" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="none"
+                  stroke="url(#patrikaGold)"
+                  stroke-width="5.5"
+                  vector-effect="non-scaling-stroke"
+                />
+              </svg>
+              <svg class="ritual-lotus ritual-lotus--top" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-lotus ritual-lotus--bottom" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-sprig ritual-sprig--left" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+              <svg class="ritual-sprig ritual-sprig--right" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+            </article>
+          </li>
+
+          <!-- Event 5: Wedding -->
+          <li class="ritual-row">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="ritual-card">
+              <svg class="ritual-frame-svg ritual-frame-bg" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="url(#ritualPaper)"
+                />
+              </svg>
+              <img src="assets/ganesha-calligraphy.jpg" alt="" class="ritual-watermark" width="1024" height="1024" loading="lazy" aria-hidden="true">
+
+              <div class="ritual-card-content">
+                <p class="ritual-tag">EVENT 5</p>
+                <h3 class="ritual-title">WEDDING</h3>
+                <span class="ritual-title-rule" aria-hidden="true">✦</span>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>10 Feb 2027 &middot; 6:00 PM</span>
+                </p>
+                <p class="ritual-meta">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                  <span>Opera Garden</span>
+                </p>
+              </div>
+
+              <svg class="ritual-frame-svg ritual-frame-stroke" viewBox="0 0 460 360" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M230,22 C258,22 276,46 312,56 C352,66 392,82 406,120 C428,136 436,154 422,182 C432,210 426,258 416,286 C404,316 364,322 326,328 C286,334 256,346 230,346 C204,346 174,334 134,328 C96,322 56,316 44,286 C34,258 28,210 38,182 C24,154 32,136 54,120 C68,82 108,66 148,56 C184,46 202,22 230,22 Z"
+                  fill="none"
+                  stroke="url(#patrikaGold)"
+                  stroke-width="5.5"
+                  vector-effect="non-scaling-stroke"
+                />
+              </svg>
+              <svg class="ritual-lotus ritual-lotus--top" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-lotus ritual-lotus--bottom" viewBox="0 0 180 76" aria-hidden="true"><use href="#ritualLotusCluster" /></svg>
+              <svg class="ritual-sprig ritual-sprig--left" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+              <svg class="ritual-sprig ritual-sprig--right" viewBox="0 0 44 100" aria-hidden="true"><use href="#ritualSideSprig" /></svg>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Sacred Blessing & Thank You -->
+  <section class="blessing-section" id="blessing-footer" aria-labelledby="blessingNames">
+    <div class="crimson-ribbon" aria-hidden="true">
+      <div class="crimson-ribbon-track">
+        <span>SACRED UNION</span><span class="ribbon-star">✦</span>
+        <span>TOGETHER FOREVER</span><span class="ribbon-star">✦</span>
+        <span>AASHIRWAD &amp; LOVE</span><span class="ribbon-star">✦</span>
+        <span>SHUBH VIVAH</span><span class="ribbon-star">✦</span>
+        <span>SAVE THE DATE</span>
+      </div>
+    </div>
+
+    <div class="blessing-stage">
+      <blockquote class="blessing-quote">
+        “Two souls, one heart, one beautiful journey.”
+      </blockquote>
+      <span class="blessing-rule" aria-hidden="true"></span>
+
+      <!-- Floral Mandap Shrine framing Lord Ganesha -->
+      <div class="shrine-frame">
+        <svg class="shrine-arch-svg" viewBox="0 0 320 380" aria-hidden="true">
+          <defs>
+            <linearGradient id="shrineGold" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#b88430" />
+              <stop offset="50%" stop-color="#f2d384" />
+              <stop offset="100%" stop-color="#9e6d22" />
+            </linearGradient>
+            <linearGradient id="shrinePillar" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#d5b281" />
+              <stop offset="45%" stop-color="#fbf0de" />
+              <stop offset="100%" stop-color="#c69d67" />
+            </linearGradient>
+          </defs>
+          <!-- Mandap pillars & scalloped arch -->
+          <rect x="44" y="102" width="18" height="232" rx="4" fill="url(#shrinePillar)" stroke="#c79540" stroke-width="1.2" />
+          <rect x="258" y="102" width="18" height="232" rx="4" fill="url(#shrinePillar)" stroke="#c79540" stroke-width="1.2" />
+          <path d="M40,112 C48,74 96,42 160,36 C224,42 272,74 280,112" fill="none" stroke="url(#shrineGold)" stroke-width="10" stroke-linecap="round" />
+          <path d="M58,116 C68,84 108,58 160,52 C212,58 252,84 262,116" fill="none" stroke="#f7e4bc" stroke-width="4" />
+          <!-- Top rose & greenery arch -->
+          <g fill="#5b7c35">
+            <ellipse cx="76" cy="74" rx="18" ry="6" transform="rotate(-38 76 74)" />
+            <ellipse cx="116" cy="48" rx="18" ry="6" transform="rotate(-18 116 48)" />
+            <ellipse cx="204" cy="48" rx="18" ry="6" transform="rotate(18 204 48)" />
+            <ellipse cx="244" cy="74" rx="18" ry="6" transform="rotate(38 244 74)" />
+          </g>
+          <g transform="translate(160 36)"><circle r="15" fill="#ffd4de" /><circle r="9" fill="#ef7e97" /><circle r="4" fill="#c94b63" /></g>
+          <g transform="translate(124 44)"><circle r="11" fill="#fff3e4" /><circle r="5" fill="#f3b695" /></g>
+          <g transform="translate(196 44)"><circle r="11" fill="#fff3e4" /><circle r="5" fill="#f3b695" /></g>
+          <g transform="translate(92 58)"><circle r="11" fill="#ffd4de" /><circle r="5.5" fill="#ef7e97" /></g>
+          <g transform="translate(228 58)"><circle r="11" fill="#ffd4de" /><circle r="5.5" fill="#ef7e97" /></g>
+          <g transform="translate(56 88)"><circle r="10" fill="#fff3e4" /><circle r="5" fill="#f3b695" /></g>
+          <g transform="translate(264 88)"><circle r="10" fill="#fff3e4" /><circle r="5" fill="#f3b695" /></g>
+          <!-- Hanging jasmine strands & brass bells -->
+          <g fill="#fffcf4" stroke="#e4d6be" stroke-width="0.6">
+            <circle cx="80" cy="96" r="3.6" /><circle cx="80" cy="108" r="3.4" /><circle cx="80" cy="120" r="3.2" />
+            <circle cx="240" cy="96" r="3.6" /><circle cx="240" cy="108" r="3.4" /><circle cx="240" cy="120" r="3.2" />
+          </g>
+          <line x1="80" y1="124" x2="80" y2="148" stroke="#8f6729" stroke-width="1.8" />
+          <path d="M72,150 C72,146 88,146 88,150 L92,166 L68,166 Z" fill="url(#garlandBell)" />
+          <line x1="240" y1="124" x2="240" y2="148" stroke="#8f6729" stroke-width="1.8" />
+          <path d="M232,150 C232,146 248,146 248,150 L252,166 L228,166 Z" fill="url(#garlandBell)" />
+          <!-- Base platform + urli rose bowl + flanking diyas -->
+          <rect x="34" y="330" width="252" height="14" rx="5" fill="url(#shrineGold)" />
+          <ellipse cx="160" cy="326" rx="34" ry="10" fill="#d79c40" stroke="#8f5f1a" stroke-width="1.2" />
+          <ellipse cx="160" cy="322" rx="28" ry="6" fill="#f6a2b5" />
+          <circle cx="72" cy="312" r="10" fill="#fff2ad" opacity="0.7" />
+          <path d="M72,298 C75,305 76,310 72,314 C68,310 69,305 72,298 Z" fill="#ff9f1c" />
+          <path d="M60,318 Q72,324 84,318 L80,328 H64 Z" fill="url(#shrineGold)" />
+          <circle cx="248" cy="312" r="10" fill="#fff2ad" opacity="0.7" />
+          <path d="M248,298 C251,305 252,310 248,314 C244,310 245,305 248,298 Z" fill="#ff9f1c" />
+          <path d="M236,318 Q248,324 260,318 L256,328 H240 Z" fill="url(#shrineGold)" />
+        </svg>
+
+        <div class="shrine-ganesha">
+          <img
+            src="assets/ganesha-arch.jpg"
+            alt="Lord Ganesha seated beneath the floral mandap arch"
+            width="1024"
+            height="1024"
+            loading="lazy"
+          >
+        </div>
+      </div>
+
+      <h2 class="blessing-names" id="blessingNames">Kartik &amp; Priyanshi</h2>
+      <div class="blessing-ornament" aria-hidden="true">
+        <span></span><span class="blessing-flower">✿</span><span></span>
+      </div>
+      <p class="blessing-thanks">“Thank You for Being Part of Our Celebration”</p>
+    </div>
+  </section>
+
+  <!-- Section 8: Venue & Interactive Location Map (Location Only, No RSVP Form) -->
+  <section class="venue-section" id="venue-location" aria-labelledby="venueHeading">
+    <div class="pink-toran-banner" aria-hidden="true"></div>
+
+    <div class="venue-stage">
+      <header class="venue-header">
+        <p class="venue-script">Wedding Venue &amp; Directions</p>
+        <h2 class="venue-heading" id="venueHeading">Location &amp; Venue</h2>
+        <p class="venue-sub">Tap a pin on the map to view celebration details or open GPS directions.</p>
+      </header>
+
+      <div class="location-card">
+        <div class="location-card-toolbar">
+          <span class="toolbar-label">Wedding Venues</span>
+          <div class="map-mode-switch" role="group" aria-label="Map view mode">
+            <button type="button" class="map-mode-btn is-active" id="modeStyledMap" aria-pressed="true">Venue Pins</button>
+            <button type="button" class="map-mode-btn" id="modeGoogleMap" aria-pressed="false">Google Map</button>
+          </div>
+        </div>
+
+        <div class="venue-map-viewport" id="venueMapViewport">
+          <!-- Zoom Controls -->
+          <div class="map-zoom-controls" id="mapZoomControls" role="group" aria-label="Map zoom controls">
+            <button type="button" class="map-zoom-btn" id="mapZoomIn" aria-label="Zoom in map">+</button>
+            <button type="button" class="map-zoom-btn" id="mapZoomOut" aria-label="Zoom out map">−</button>
+          </div>
+
+          <!-- Embedded Live Google Map for Opera Garden -->
+          <iframe
+            class="venue-google-iframe"
+            id="venueGoogleIframe"
+            title="Opera Garden location on Google Maps"
+            src="https://maps.google.com/maps?q=24.615657,73.723448&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            hidden
+          ></iframe>
+
+          <!-- Stylized Interactive Jaisalmer Venue Map -->
+          <div class="venue-map-canvas" id="venueMapCanvas">
+            <svg class="venue-map-svg" viewBox="0 0 800 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="800" height="460" fill="#f9f5ee" />
+              <!-- Subtle neighborhood blocks -->
+              <path d="M510,270 L760,270 L760,440 L510,440 Z" fill="#efe9df" />
+              <path d="M30,30 L340,30 L340,210 L30,210 Z" fill="#f3efe6" />
+              <path d="M540,360 L660,330 L680,420 L550,430 Z" fill="#f2d6d8" opacity="0.65" />
+              <!-- Secondary roads -->
+              <path d="M0,140 C180,155 310,190 480,175 C610,165 710,120 800,115" fill="none" stroke="#e3d8c6" stroke-width="5" />
+              <path d="M290,0 C320,140 420,250 560,460" fill="none" stroke="#e3d8c6" stroke-width="5" />
+              <!-- Main Boulevard -->
+              <path d="M355,0 C395,95 435,145 530,195 C630,248 665,335 795,380" fill="none" stroke="#f4aa97" stroke-width="8" stroke-linecap="round" />
+              <!-- Garden Avenue -->
+              <path d="M0,295 C140,290 250,315 390,335 C490,350 560,320 630,295 C700,270 760,230 800,210" fill="none" stroke="#eef09e" stroke-width="8" stroke-linecap="round" />
+              <path d="M0,295 C140,290 250,315 390,335 C490,350 560,320 630,295 C700,270 760,230 800,210" fill="none" stroke="#c8ba72" stroke-width="1" />
+              <!-- Map landmarks -->
+              <g font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#8b7d70" font-weight="600">
+                <text x="200" y="232">Opera Garden</text>
+                <text x="585" y="365" font-size="15" fill="#6b5c51">Niwas Sthan</text>
+              </g>
+            </svg>
+
+            <!-- Pin 1: Opera Garden (Haldi, Sangeet, Ring Ceremony & Wedding) -->
+            <button
+              type="button"
+              class="map-pin map-pin--sangeet is-active"
+              id="pinPalace"
+              data-venue-key="opera"
+              aria-pressed="true"
+            >
+              <span class="map-pin-pill">Opera Garden &middot; 9–10 Feb</span>
+              <span class="map-pin-marker" aria-hidden="true"></span>
+            </button>
+
+            <!-- Pin 2: Niwas Sthan (Ganpati Sthapana) -->
+            <button
+              type="button"
+              class="map-pin map-pin--haldi"
+              id="pinCourtyard"
+              data-venue-key="niwas"
+              aria-pressed="false"
+            >
+              <span class="map-pin-pill">Niwas Sthan &middot; Ganpati Sthapana</span>
+              <span class="map-pin-marker" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Selected Venue Details Panel -->
+        <div class="venue-details-bar" id="venueDetailsBar" aria-live="polite">
+          <div class="venue-info">
+            <p class="venue-events-tag" id="venueEventsTag">HALDI, SANGEET, RING CEREMONY &amp; WEDDING</p>
+            <h3 class="venue-name" id="venueTitle">Opera Garden</h3>
+            <p class="venue-address" id="venueAddress">9 Feb: Haldi (10:15 AM), Sangeet (6:15 PM), Ring Ceremony (7:15 PM)</p>
+            <p class="venue-timing" id="venueTiming">10 Feb 2027: Wedding Ceremony at 6:00 PM</p>
+          </div>
+          <a
+            class="venue-directions-btn"
+            id="venueDirectionsLink"
+            href="https://www.google.com/maps/place/Spot+On+71427+Opera+Hotel+and+Banquets/@24.615657,73.723448,582m/data=!3m2!1e3!4b1!4m9!3m8!1s0x3967e5b61217fc05:0x6a313cf238ea4da0!5m2!4m1!1i2!8m2!3d24.615657!4d73.723448!16s%2Fg%2F11g6981n53?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="3 11 22 2 13 21 11 13 3 11" />
+            </svg>
+            <span>Open in Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+</body>
+</html>
