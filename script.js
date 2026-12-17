@@ -120,7 +120,7 @@ function openDoor() {
   }
   replayBtn.hidden = false;
   startMusicOnOpen();
-  doorStatus.textContent = 'Invitation opened: You are cordially invited to the wedding of Kartik and Priyanshi. Scroll down for the formal invitation and couple showcase.';
+  doorStatus.textContent = 'Invitation opened: You are cordially invited to the wedding of Priyanshi and Kartik. Scroll down for the formal invitation and couple showcase.';
 }
 
 function replayDoor() {

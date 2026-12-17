@@ -498,14 +498,14 @@
     justify-content: center;
     gap: 0.05rem;
     min-block-size: 44px;
-    min-inline-size: 44px;
-    padding-inline: 0.75rem;
+    min-inline-size: 84px;
+    padding-inline: 0.85rem;
+    background: radial-gradient(ellipse at center, rgba(255, 249, 238, 0.88) 0%, rgba(255, 249, 238, 0.5) 55%, transparent 80%);
     font-family: var(--font-eyebrow);
     font-size: clamp(0.68rem, 2.7cqi, 0.8rem);
     font-weight: 600;
     letter-spacing: 0.18em;
     color: #4f1a1c;
-    text-shadow: 0 1px 6px rgba(255, 249, 238, 0.95);
     text-decoration: none;
     border-radius: 999px;
     transition: transform 0.2s ease, color 0.2s ease;
