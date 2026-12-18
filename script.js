@@ -14,9 +14,6 @@ const cdDays = document.getElementById('cdDays');
 const cdHours = document.getElementById('cdHours');
 const cdMinutes = document.getElementById('cdMinutes');
 const cdSeconds = document.getElementById('cdSeconds');
-const polaroidTrack = document.getElementById('polaroidTrack');
-const polaroidPrev = document.getElementById('polaroidPrev');
-const polaroidNext = document.getElementById('polaroidNext');
 const ritualsTimeline = document.getElementById('ritualsTimeline');
 const timelineRail = document.getElementById('timelineRail');
 const timelinePlane = document.getElementById('timelinePlane');
@@ -492,23 +489,6 @@ function initTimelinePlane() {
 }
 
 /* ============================================================
-   Section 5: Polaroid Gallery Mobile Navigation
-   ============================================================ */
-function initPolaroidNav() {
-  if (!polaroidTrack || !polaroidPrev || !polaroidNext) return;
-
-  const stepWidth = () => Math.max(240, Math.round(polaroidTrack.clientWidth * 0.78));
-
-  polaroidPrev.addEventListener('click', () => {
-    polaroidTrack.scrollBy({ left: -stepWidth(), behavior: 'smooth' });
-  });
-
-  polaroidNext.addEventListener('click', () => {
-    polaroidTrack.scrollBy({ left: stepWidth(), behavior: 'smooth' });
-  });
-}
-
-/* ============================================================
    Section 8: Venue Map Pins & Zoom Controls
    ============================================================ */
 const VENUE_DETAILS = {
@@ -638,7 +618,6 @@ function initMusicPlayer() {
 }
 
 initCountdown();
-initPolaroidNav();
 initTimelinePlane();
 initVenueMap();
 initMusicPlayer();
